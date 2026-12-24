@@ -14,13 +14,21 @@ Install tools:
 
     brew install yt-dlp ffmpeg
 
-Install app dependencies:
+Get the code and install the app's dependencies:
 
+    git clone https://github.com/thedirtyastro/youtube-playlist-downloader.git
+    cd youtube-playlist-downloader
     npm install
 
 Run:
 
     npm start
+
+## How it works
+
+- `main.js` runs `yt-dlp` to read the playlist and download the items you select. FFmpeg converts them when you choose MP3.
+- `renderer.js`, `index.html` and `styles.css` make up the window.
+- `preload.js` passes messages between the two.
 
 ## Packaging
 
